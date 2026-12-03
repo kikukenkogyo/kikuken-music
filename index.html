@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>菊建ミュージック</title>
+<meta name="description" content="株式会社菊建興業の曲が聴けます">
+<meta property="og:title" content="菊建ミュージック">
+<meta property="og:description" content="株式会社菊建興業の曲が聴けます">
+<meta property="og:image" content="https://kikukenkogyo.github.io/kikuken-music/icon-512.png">
+<meta name="theme-color" content="#1b1226">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="菊建ミュージック">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<style>
+  :root { --bg:#1b1226; --card:#2a1d3a; --ink:#fff; --sub:#c3b3d3; --pink:#ec2674; --yel:#ffde3c; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:560px; margin:0 auto; padding:calc(18px + env(safe-area-inset-top)) 18px calc(190px + env(safe-area-inset-bottom)); }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:20px; }
+  header img { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size:23px; margin:0; line-height:1.3; }
+  header p { margin:2px 0 0; color:var(--sub); font-size:13px; }
+  button { font:inherit; color:inherit; border:0; background:none; cursor:pointer; }
+  .song { background:var(--card); border-radius:18px; margin-bottom:12px; overflow:hidden; border:2px solid transparent; }
+  .song.on { border-color:var(--pink); }
+  .row { display:flex; align-items:center; gap:14px; width:100%; padding:14px; text-align:left; }
+  .pl { flex:none; width:58px; height:58px; border-radius:50%; display:grid; place-items:center; background:var(--c); }
+  .pl svg { width:26px; height:26px; fill:#fff; }
+  .nm { font-size:20px; font-weight:800; }
+  .ds { color:var(--sub); font-size:14px; margin-top:2px; }
+  .lb { display:block; width:100%; padding:12px; font-size:15px; font-weight:700; color:var(--yel); border-top:1px solid #ffffff1c; }
+  .ly { padding:2px 18px 18px; display:none; }
+  .ly.on { display:block; }
+  .ly h3 { font-size:13px; color:var(--yel); margin:18px 0 8px; }
+  .ly p { margin:0 0 12px; line-height:1.5; }
+  .ly .en { font-size:16px; font-weight:700; }
+  .ly .ja { font-size:14px; color:var(--sub); }
+  .add { background:#ffffff10; border-radius:18px; margin-top:22px; padding:4px 18px; }
+  .add summary { padding:13px 0; font-weight:700; font-size:15px; cursor:pointer; }
+  .add ol { margin:0 0 12px; padding-left:22px; line-height:1.8; font-size:14px; color:var(--sub); }
+  .add b { color:#fff; }
+  .add h4 { margin:8px 0 4px; font-size:14px; }
+  .bar { position:fixed; left:0; right:0; bottom:0; background:#120b1af5; border-top:1px solid #ffffff22; padding:10px 18px calc(12px + env(safe-area-inset-bottom)); }
+  .in { max-width:560px; margin:0 auto; }
+  .now { text-align:center; font-weight:700; font-size:15px; min-height:22px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .tm { display:flex; align-items:center; gap:10px; font-size:12px; color:var(--sub); font-variant-numeric:tabular-nums; }
+  input[type=range] { flex:1; height:34px; accent-color:var(--pink); margin:0; }
+  .ct { display:flex; justify-content:center; align-items:center; gap:26px; }
+  .ct button { width:52px; height:52px; border-radius:50%; display:grid; place-items:center; }
+  .ct svg { width:28px; height:28px; fill:#fff; }
+  .ct .big { width:66px; height:66px; background:var(--pink); }
+  .ct .big svg { width:32px; height:32px; }
+  .err { color:var(--yel); font-size:13px; text-align:center; }
+  button:focus-visible, summary:focus-visible, input:focus-visible { outline:3px solid var(--yel); outline-offset:2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="icon-192.png" alt=""><div><h1>菊建ミュージック</h1><p>株式会社 菊建興業</p></div></header>
+  <main id="list"></main>
+  <details class="add" id="add">
+    <summary>📱 携帯にアイコンを置くには</summary>
+    <h4>iPhone（Safariで開く）</h4>
+    <ol><li>画面の下の <b>共有</b>（□に↑の印）を押す</li><li><b>ホーム画面に追加</b> を押す</li><li>右上の <b>追加</b> を押す</li></ol>
+    <h4>Android（Chromeで開く）</h4>
+    <ol><li>右上の <b>︙</b> を押す</li><li><b>ホーム画面に追加</b> を押す</li><li><b>追加</b>（または インストール）を押す</li></ol>
+    <p style="font-size:13px;color:var(--sub);margin:0 0 14px">LINEの中で開いている時は、先にSafariかChromeで開き直してください。</p>
+  </details>
+</div>
+<div class="bar"><div class="in">
+  <div class="now" id="now">曲を選んでください</div>
+  <div class="err" id="err" role="status"></div>
+  <div class="tm"><span id="t0">0:00</span><input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="再生の位置"><span id="t1">0:00</span></div>
+  <div class="ct">
+    <button id="prev" aria-label="前の曲"><svg viewBox="0 0 24 24"><path d="M6 5h2.5v14H6zM20 5v14L9.500 12z"/></svg></button>
+    <button id="play" class="big" aria-label="再生"></button>
+    <button id="next" aria-label="次の曲"><svg viewBox="0 0 24 24"><path d="M15.500 5H18v14h-2.500zM4 5l10.500 7L4 19z"/></svg></button>
+  </div>
+</div></div>
+<audio id="au" preload="none"></audio>
+<script>
+const $ = (i) => document.getElementById(i), au = $("au");
+const PLAY = '<svg viewBox="0 0 24 24"><path d="M7 4.500v15l12.500-7.500z"/></svg>', STOP = '<svg viewBox="0 0 24 24"><path d="M6 4.500h4.200v15H6zM13.800 4.500H18v15h-4.200z"/></svg>';
+const mm = (s) => isFinite(s) ? Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0") : "0:00";
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+let S = [], cur = -1, drag = false;
+function ui() {
+  const on = cur >= 0 && !au.paused;
+  $("play").innerHTML = on ? STOP : PLAY; $("play").setAttribute("aria-label", on ? "一時停止" : "再生");
+  document.querySelectorAll(".song").forEach((d, i) => { d.classList.toggle("on", i === cur); d.querySelector(".pl").innerHTML = i === cur && on ? STOP : PLAY; });
+}
+function go(i) {
+  if (!S.length) return;
+  i = (i + S.length) % S.length;
+  if (i !== cur) {
+    cur = i; const s = S[i];
+    au.src = `songs/${s.id}.mp3?v=${s.size}`; $("now").textContent = `${s.name}　${s.desc}`; $("t1").textContent = mm(s.sec); $("seek").value = 0;
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: `${s.name} ${s.desc}`, artist: "株式会社菊建興業", album: "菊建ミュージック", artwork: [{ src: "icon-512.png", sizes: "512x512", type: "image/png" }] });
+  }
+  $("err").textContent = "";
+  au.play().catch((e) => { if (e.name !== "AbortError") $("err").textContent = "再生できませんでした。もう一度 ▶ を押してください。"; });
+}
+const toggle = (i) => { if (i === cur && !au.paused) au.pause(); else go(i); };
+$("play").onclick = () => toggle(cur < 0 ? 0 : cur);
+$("prev").onclick = () => { if (cur >= 0 && au.currentTime > 3) au.currentTime = 0; else go(cur < 0 ? 0 : cur - 1); };
+$("next").onclick = () => go(cur + 1);
+au.onplay = au.onpause = ui;
+au.onended = () => { if (cur < S.length - 1) go(cur + 1); else ui(); };        // 次の曲へ。最後の曲で止まる
+au.onerror = () => { if (cur >= 0) $("err").textContent = "曲を読みこめませんでした。電波を確かめてください。"; };
+au.ontimeupdate = () => { const d = au.duration || (S[cur] || {}).sec || 0; $("t0").textContent = mm(au.currentTime); if (!drag && d) $("seek").value = au.currentTime / d * 100; };
+$("seek").oninput = () => { drag = true; $("t0").textContent = mm($("seek").value / 100 * (au.duration || 0)); };
+$("seek").onchange = () => { if (au.duration) au.currentTime = $("seek").value / 100 * au.duration; drag = false; };
+if ("mediaSession" in navigator) for (const [k, f] of [["play", () => go(Math.max(cur, 0))], ["pause", () => au.pause()], ["previoustrack", () => $("prev").onclick()], ["nexttrack", () => $("next").onclick()]]) try { navigator.mediaSession.setActionHandler(k, f); } catch {}
+if (navigator.standalone || matchMedia("(display-mode: standalone)").matches) $("add").style.display = "none";   // もうアイコンから開いている人には出さない
+fetch("songs.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw 0; return r.json(); }).then((j) => {
+  S = j;
+  S.forEach((s, i) => {
+    const d = el("div", "song"), r = el("button", "row"), p = el("span", "pl"), t = el("span"), b = el("button", "lb", "歌詞を見る"), l = el("div", "ly");
+    d.style.setProperty("--c", s.color); t.append(el("div", "nm", s.name), el("div", "ds", `${s.desc}・${mm(s.sec)}`)); r.append(p, t); r.onclick = () => toggle(i);
+    r.setAttribute("aria-label", `${s.name} ${s.desc} を再生・一時停止`);
+    for (const c of s.lyrics) { l.append(el("h3", "", c.h)); for (const [e, ja] of c.l) { const q = el("p"); q.append(el("div", "en", e)); if (ja) q.append(el("div", "ja", ja)); l.append(q); } }
+    b.setAttribute("aria-expanded", "false"); b.onclick = () => { const o = l.classList.toggle("on"); b.textContent = o ? "歌詞を閉じる" : "歌詞を見る"; b.setAttribute("aria-expanded", o); };
+    d.append(r, b, l); $("list").append(d);
+  });
+  ui();
+}).catch(() => { $("list").textContent = "曲の一覧を読みこめませんでした。電波を確かめて、開き直してください。"; });
+ui();
+</script>
+</body>
+</html>
