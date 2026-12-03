@@ -1,11 +1,11 @@
 [
  {
   "id": "a",
-  "name": "曲A",
-  "desc": "召喚獣の動画の曲",
+  "name": "The Work Is Real",
+  "desc": "仕事はガチ",
   "sec": 70,
   "color": "#7b4dff",
-  "size": 2404490,
+  "size": 2404512,
   "lyrics": [
    {
     "h": "ラップ・前半",
@@ -96,11 +96,11 @@
  },
  {
   "id": "b",
-  "name": "曲B",
-  "desc": "ゆったりラップ",
+  "name": "Just as Planned",
+  "desc": "計画どおり",
   "sec": 81,
   "color": "#00a6a6",
-  "size": 2103348,
+  "size": 2103370,
   "lyrics": [
    {
     "h": "女性のラップ",
@@ -228,11 +228,11 @@
  },
  {
   "id": "c",
-  "name": "曲C",
-  "desc": "疾走メロコア",
+  "name": "Break It with Style",
+  "desc": "かっこよく壊そう",
   "sec": 64,
   "color": "#ec2674",
-  "size": 2213896,
+  "size": 2213934,
   "lyrics": [
    {
     "h": "サビ",
