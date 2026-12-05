@@ -59,10 +59,38 @@
   .ct .md.on { background:#ec267420; color:var(--acc); }
   .ct .md.on svg { fill:var(--acc); }
   .err { color:var(--acc); font-size:13px; text-align:center; }
+  /* 今かけている曲の歌詞（歌っている所に合わせて自動で出す） */
+  .stage { display:none; position:relative; overflow:hidden; margin:0 14px 14px; padding:14px 16px 16px; min-height:212px; border-radius:16px;
+           background:linear-gradient(140deg, color-mix(in srgb, var(--c) 16%, #fff), #fff 55%, color-mix(in srgb, var(--pink) 10%, #fff)); }
+  .song.on .stage { display:block; }
+  .stage::before { content:""; position:absolute; right:-40px; top:-40px; width:150px; height:150px; border-radius:50%;
+           background:radial-gradient(circle, color-mix(in srgb, var(--c) 30%, transparent) 0 2px, transparent 3px) 0 0/14px 14px; opacity:.55; pointer-events:none; }
+  .sh { display:flex; align-items:center; gap:8px; font-size:12px; font-weight:800; letter-spacing:.08em; color:var(--c); margin-bottom:10px; }
+  .eq { display:inline-flex; align-items:flex-end; gap:2px; height:13px; }
+  .eq i { width:3px; height:100%; border-radius:2px; background:var(--c); transform-origin:bottom; transform:scaleY(.3); }
+  .song.on.play .eq i { animation:eq .9s ease-in-out infinite; }
+  .eq i:nth-child(2) { animation-delay:-.3s !important; } .eq i:nth-child(3) { animation-delay:-.6s !important; }
+  @keyframes eq { 0%,100% { transform:scaleY(.3); } 50% { transform:scaleY(1); } }
+  .ovl { font-size:14px; font-weight:800; font-style:italic; color:var(--pink); margin-bottom:6px; }
+  .ovl small { display:block; font-size:12px; font-weight:600; font-style:normal; color:var(--sub); }
+  .pv, .nx { font-size:13px; color:var(--sub); opacity:.55; line-height:1.35; }
+  .cu { margin:8px 0; }
+  .cu .e { font-size:22px; font-weight:900; line-height:1.3; letter-spacing:.01em;
+           background:linear-gradient(90deg, var(--c), var(--pink)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .cu .j { font-size:15px; font-weight:700; color:var(--ink); margin-top:4px; }
+  .cu.gap .e { font-size:30px; }
+  .rise { animation:rise .45s cubic-bezier(.2,.8,.2,1); }
+  @keyframes rise { from { opacity:0; transform:translateY(14px); filter:blur(3px); } to { opacity:1; transform:none; filter:none; } }
+  @media (prefers-reduced-motion:reduce) { .rise, .song.on.play .eq i { animation:none; } }
+  html, body { overscroll-behavior-y:contain; }
+  .ptr { position:fixed; left:0; right:0; top:0; height:0; overflow:hidden; display:flex; align-items:flex-end; justify-content:center; z-index:5; pointer-events:none; }
+  .ptr span { margin-bottom:10px; padding:7px 16px; border-radius:20px; background:var(--card); box-shadow:0 2px 10px #c2185b33; color:var(--acc); font-size:14px; font-weight:700; white-space:nowrap; }
+  .ptr.go, .ptr.go ~ .wrap { transition:height .2s, transform .2s; }
   button:focus-visible, summary:focus-visible, input:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
 </style>
 </head>
 <body>
+<div class="ptr" id="ptr" aria-live="polite"><span id="ptrT"></span></div>
 <div class="wrap">
   <header><img src="icon-192.png" alt=""><div><h1>菊建ミュージック</h1><p>株式会社 菊建興業</p></div></header>
   <main id="list"></main>
@@ -115,7 +143,7 @@ function mode() {
 function ui() {
   const on = cur >= 0 && !au.paused;
   $("play").innerHTML = on ? STOP : PLAY; $("play").setAttribute("aria-label", on ? "一時停止" : "再生");
-  document.querySelectorAll(".song").forEach((d, i) => { d.classList.toggle("on", i === cur); d.querySelector(".pl").innerHTML = i === cur && on ? STOP : PLAY; });
+  document.querySelectorAll(".song").forEach((d, i) => { d.classList.toggle("on", i === cur); d.classList.toggle("play", i === cur && on); d.querySelector(".pl").innerHTML = i === cur && on ? STOP : PLAY; });
 }
 function go(i, again) {
   if (!S.length) return;
@@ -124,6 +152,7 @@ function go(i, again) {
   if (i !== cur) {
     cur = i; const s = S[i];
     au.src = `songs/${s.id}.mp3?v=${s.size}`; $("now").textContent = `${s.name}　${s.desc}`; $("t1").textContent = mm(s.sec); $("seek").value = 0;
+    lk = ""; lyr(); setTimeout(() => { const d = document.querySelectorAll(".song")[i]; if (d) d.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 60);
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: `${s.name} ${s.desc}`, artist: "株式会社菊建興業", album: "菊建ミュージック", artwork: [{ src: "icon-512.png", sizes: "512x512", type: "image/png" }] });
   }
   $("err").textContent = "";
@@ -139,23 +168,78 @@ $("rep").onclick = () => { rep = (rep + 1) % 3; keep("km_rep", rep); mode(); };
 au.onplay = au.onpause = ui;
 au.onended = () => { if (pos() < ord.length - 1 || rep === 1) fwd(); else ui(); };        // 次の曲へ。最後まで行ったら、全曲くり返しの時だけ頭に戻る（1曲くり返しは au.loop）
 au.onerror = () => { if (cur >= 0) $("err").textContent = "曲を読みこめませんでした。電波を確かめてください。"; };
-au.ontimeupdate = () => { const d = au.duration || (S[cur] || {}).sec || 0; $("t0").textContent = mm(au.currentTime); if (!drag && d) $("seek").value = au.currentTime / d * 100; };
+au.ontimeupdate = () => { lyr(); const d = au.duration || (S[cur] || {}).sec || 0; $("t0").textContent = mm(au.currentTime); if (!drag && d) $("seek").value = au.currentTime / d * 100; };
 $("seek").oninput = () => { drag = true; $("t0").textContent = mm($("seek").value / 100 * (au.duration || 0)); };
-$("seek").onchange = () => { if (au.duration) au.currentTime = $("seek").value / 100 * au.duration; drag = false; };
+$("seek").onchange = () => { if (au.duration) au.currentTime = $("seek").value / 100 * au.duration; drag = false; lyr(); };
+// 歌っている所に合わせて歌詞を出す。songs.json の各行の3つ目＝歌い始めの秒（2回歌う行は2つ）、4つ目＝1 は、ほかの声と重ねて歌う行（ピンクで上に出す）
+let lk = "";
+function events(s) {
+  const ev = [], seen = new Set();
+  for (const c of s.lyrics) for (const [en, ja, ts, ov] of c.l) for (const t of ts || []) { const k = t + en; if (!seen.has(k)) { seen.add(k); ev.push({ t, en, ja, ov: !!ov, h: c.h }); } }
+  return ev.sort((a, b) => a.t - b.t);
+}
+function lyr() {
+  const s = S[cur]; if (!s || !s._st) return;
+  const now = au.currentTime + 0.25, M = s._ev.filter((e) => !e.ov);   // 0.25秒だけ早めに出す（読み始めが歌に間に合うように）
+  let m = -1, o = null;
+  for (const e of s._ev) { if (e.t > now) break; if (e.ov) o = now < e.t + 7 ? e : null; }
+  for (let k = 0; k < M.length; k++) if (M[k].t <= now) m = k;
+  const nx = M[m + 1], gap = m < 0 || (now - M[m].t > 7 && (!nx || nx.t - now > 1.5));   // 歌っていない所（前奏・間奏・後奏）
+  const key = [m, o && o.t, gap].join("|"); if (key === lk) return; lk = key;
+  const st = s._st, sec = m < 0 ? "前奏" : gap ? (nx ? "間奏" : "おしまい") : M[m].h;
+  st.textContent = "";
+  const sh = el("div", "sh"), eq = el("span", "eq"); eq.append(el("i"), el("i"), el("i")); sh.append(eq, el("span", "", sec)); st.append(sh);
+  if (o) { const d = el("div", "ovl rise", o.en); if (o.ja) d.append(el("small", "", o.ja)); st.append(d); }
+  if (!gap && M[m - 1]) st.append(el("div", "pv", M[m - 1].en));
+  const c = el("div", "cu rise" + (gap ? " gap" : "")); c.setAttribute("aria-live", "off");
+  if (gap) c.append(el("div", "e", "♪")); else { c.append(el("div", "e", M[m].en)); if (M[m].ja) c.append(el("div", "j", M[m].ja)); }
+  st.append(c);
+  if (nx) st.append(el("div", "nx", (gap ? "つぎ：" : "") + nx.en));
+}
 if ("mediaSession" in navigator) for (const [k, f] of [["play", () => go(Math.max(cur, 0))], ["pause", () => au.pause()], ["previoustrack", () => $("prev").onclick()], ["nexttrack", () => $("next").onclick()]]) try { navigator.mediaSession.setActionHandler(k, f); } catch {}
 if (navigator.standalone || matchMedia("(display-mode: standalone)").matches) $("add").style.display = "none";   // もうアイコンから開いている人には出さない
-fetch("songs.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw 0; return r.json(); }).then((j) => {
-  S = j; mk(-1);
-  S.forEach((s, i) => {
-    const d = el("div", "song"), r = el("button", "row"), p = el("span", "pl"), t = el("span"), b = el("button", "lb", "歌詞を見る"), l = el("div", "ly");
-    d.style.setProperty("--c", s.color); t.append(el("div", "nm", s.name), el("div", "ds", `${s.desc}・${mm(s.sec)}`)); r.append(p, t); r.onclick = () => pick(i);
-    r.setAttribute("aria-label", `${s.name} ${s.desc} を再生・一時停止`);
-    for (const c of s.lyrics) { l.append(el("h3", "", c.h)); for (const [e, ja] of c.l) { const q = el("p"); q.append(el("div", "en", e)); if (ja) q.append(el("div", "ja", ja)); l.append(q); } }
-    b.setAttribute("aria-expanded", "false"); b.onclick = () => { const o = l.classList.toggle("on"); b.textContent = o ? "歌詞を閉じる" : "歌詞を見る"; b.setAttribute("aria-expanded", o); };
-    d.append(r, b, l); $("list").append(d);
+// 曲の一覧を読む。again=true は「引っぱって更新」の時（今かけている曲はそのまま続ける）
+function load(again) {
+  return fetch("songs.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw 0; return r.json(); }).then((j) => {
+    const id = S[cur] ? S[cur].id : null;
+    S = j; $("list").textContent = "";
+    if (id != null) { cur = S.findIndex((s) => s.id === id); if (cur < 0) { cur = -1; au.pause(); au.removeAttribute("src"); $("now").textContent = "曲を選んでください"; } }
+    mk(cur);
+    S.forEach((s, i) => {
+      const d = el("div", "song"), r = el("button", "row"), p = el("span", "pl"), t = el("span"), b = el("button", "lb", "歌詞を見る"), l = el("div", "ly");
+      d.style.setProperty("--c", s.color); t.append(el("div", "nm", s.name), el("div", "ds", `${s.desc}・${mm(s.sec)}`)); r.append(p, t); r.onclick = () => pick(i);
+      r.setAttribute("aria-label", `${s.name} ${s.desc} を再生・一時停止`);
+      for (const c of s.lyrics) { l.append(el("h3", "", c.h)); for (const [e, ja] of c.l) { const q = el("p"); q.append(el("div", "en", e)); if (ja) q.append(el("div", "ja", ja)); l.append(q); } }
+      b.setAttribute("aria-expanded", "false"); b.onclick = () => { const o = l.classList.toggle("on"); b.textContent = o ? "歌詞を閉じる" : "歌詞を見る"; b.setAttribute("aria-expanded", o); };
+      s._ev = events(s); s._st = el("div", "stage");
+      d.append(r, s._st, b, l); $("list").append(d);
+    });
+    ui(); lk = ""; lyr();
   });
-  ui();
-}).catch(() => { $("list").textContent = "曲の一覧を読みこめませんでした。電波を確かめて、開き直してください。"; });
+}
+load().catch(() => { $("list").textContent = "曲の一覧を読みこめませんでした。電波を確かめて、画面を下に引っぱってください。"; });
+// 引っぱって更新：いちばん上で画面を下に引っぱって、はなすと最新にする
+// 曲をかけていない時はページごと読み直す（画面の作りの直しも入る）。かけている時は、曲を止めないように一覧だけ読み直す
+(() => {
+  const ptr = $("ptr"), T = $("ptrT"), NEED = 70; let y0 = null, h = 0, busy = false;
+  const wrap = document.querySelector(".wrap");
+  const show = (px, txt) => { ptr.style.height = px + "px"; wrap.style.transform = px ? `translateY(${px}px)` : ""; if (txt) T.textContent = txt; };
+  addEventListener("touchstart", (e) => { if (busy || scrollY > 0 || e.target.closest(".bar")) return; y0 = e.touches[0].clientY; h = 0; ptr.classList.remove("go"); }, { passive: true });
+  addEventListener("touchmove", (e) => {
+    if (y0 == null) return;
+    const dy = e.touches[0].clientY - y0;
+    if (dy <= 0 || scrollY > 0) { h = 0; show(0); return; }
+    h = Math.min(dy * 0.5, 110); show(h + 20, h >= NEED ? "↑ はなすと更新します" : "↓ 引っぱって更新");
+  }, { passive: true });
+  addEventListener("touchend", () => {
+    if (y0 == null) return; y0 = null; ptr.classList.add("go");
+    if (h < NEED) return show(0);
+    busy = true; show(70, "更新しています…");
+    if (au.paused) { location.reload(); return; }
+    load(true).then(() => show(70, "最新にしました")).catch(() => show(70, "読みこめませんでした。電波を確かめてください"))
+      .finally(() => setTimeout(() => { show(0); busy = false; }, 1200));
+  });
+})();
 shuf = keep("km_shuf") === "1"; rep = Math.min(2, Math.max(0, parseInt(keep("km_rep")) || 0)); mode();
 ui();
 </script>

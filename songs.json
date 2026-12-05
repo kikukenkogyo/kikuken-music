@@ -12,19 +12,31 @@
     "l": [
      [
       "Once we start, we can't stop, that's a fact",
-      "壊し始めたら、もう止まれない。それが現実"
+      "壊し始めたら、もう止まれない。それが現実",
+      [
+       6.34
+      ]
      ],
      [
       "So before we break, we plan every act",
-      "だから壊す前に、すべての手順を計画する"
+      "だから壊す前に、すべての手順を計画する",
+      [
+       9.82
+      ]
      ],
      [
       "We draw the plan, then we break it ourselves",
-      "自分たちで計画して、自分たちで壊す"
+      "自分たちで計画して、自分たちで壊す",
+      [
+       13.36
+      ]
      ],
      [
       "Planning is skill, and the work tells",
-      "計画も腕のうち。仕事が証明する"
+      "計画も腕のうち。仕事が証明する",
+      [
+       16.68
+      ]
      ]
     ]
    },
@@ -33,19 +45,31 @@
     "l": [
      [
       "Small site, tall tower, we take them all",
-      "小さな現場から大きなビルまで、全部やる"
+      "小さな現場から大きなビルまで、全部やる",
+      [
+       20.36
+      ]
      ],
      [
       "Step by step, just as planned, every wall",
-      "一歩ずつ、計画どおりに、壁を一枚ずつ"
+      "一歩ずつ、計画どおりに、壁を一枚ずつ",
+      [
+       23.86
+      ]
      ],
      [
       "Can't summon a beast? We don't need one",
-      "召喚獣は呼べない？ 必要ないさ"
+      "召喚獣は呼べない？ 必要ないさ",
+      [
+       27.28
+      ]
      ],
      [
       "Pink machines on call, real work gets done",
-      "ピンクの重機を呼べば、仕事はガチで片づく"
+      "ピンクの重機を呼べば、仕事はガチで片づく",
+      [
+       30.7
+      ]
      ]
     ]
    },
@@ -54,11 +78,21 @@
     "l": [
      [
       "Pink machines, the work is real",
-      "重機はピンク、仕事はガチ"
+      "重機はピンク、仕事はガチ",
+      [
+       33.8,
+       47.6
+      ],
+      1
      ],
      [
       "Just as planned, just as planned",
-      "計画どおり、計画どおり"
+      "計画どおり、計画どおり",
+      [
+       40.6,
+       54.4
+      ],
+      1
      ]
     ]
    },
@@ -67,19 +101,35 @@
     "l": [
      [
       "Check the height, check the space, leave room to step back",
-      "高さを確かめ、作業スペースを確かめ、下がれる余地を残す"
+      "高さを確かめ、作業スペースを確かめ、下がれる余地を残す",
+      [
+       34.18,
+       48.04
+      ]
      ],
      [
       "Scaffold up tight, hold the rubble back",
-      "足場をしっかり組んで、ガラを外へ出さない"
+      "足場をしっかり組んで、ガラを外へ出さない",
+      [
+       37.8,
+       51.7
+      ]
      ],
      [
       "Water on the dust, curtains up, keep it clean",
-      "散水して、カーテンを張って、粉じんを出さない"
+      "散水して、カーテンを張って、粉じんを出さない",
+      [
+       40.96,
+       54.86
+      ]
      ],
      [
       "Hollow out the middle, pull the walls in, that's the scheme",
-      "中をくり抜いて、壁は内側へ。それが計画"
+      "中をくり抜いて、壁は内側へ。それが計画",
+      [
+       44.68,
+       58.58
+      ]
      ]
     ]
    },
@@ -88,7 +138,10 @@
     "l": [
      [
       "Pink machines, real work, nothing less, nothing more",
-      "重機はピンク、仕事はガチ。それ以上でも以下でもない"
+      "重機はピンク、仕事はガチ。それ以上でも以下でもない",
+      [
+       62.26
+      ]
      ]
     ]
    }
@@ -107,35 +160,59 @@
     "l": [
      [
       "Once we start, we can't stop, that's a fact",
-      "壊し始めたら、もう止まれない。それが現実"
+      "壊し始めたら、もう止まれない。それが現実",
+      [
+       5.1
+      ]
      ],
      [
       "So before we break, we plan every act",
-      "だから壊す前に、すべての手順を計画する"
+      "だから壊す前に、すべての手順を計画する",
+      [
+       7.36
+      ]
      ],
      [
       "We draw the plan, then we break it ourselves",
-      "自分たちで計画して、自分たちで壊す"
+      "自分たちで計画して、自分たちで壊す",
+      [
+       9.92
+      ]
      ],
      [
       "Planning is skill, and the work tells",
-      "計画も腕のうち。仕事が証明する"
+      "計画も腕のうち。仕事が証明する",
+      [
+       12.84
+      ]
      ],
      [
       "Small site, tall tower, we take them all",
-      "小さな現場から大きなビルまで、全部やる"
+      "小さな現場から大きなビルまで、全部やる",
+      [
+       15.02
+      ]
      ],
      [
       "Step by step, just as planned, every wall",
-      "一歩ずつ、計画どおりに、壁を一枚ずつ"
+      "一歩ずつ、計画どおりに、壁を一枚ずつ",
+      [
+       17.72
+      ]
      ],
      [
       "Can't summon a beast? We don't need one",
-      "召喚獣は呼べない？ 必要ないさ"
+      "召喚獣は呼べない？ 必要ないさ",
+      [
+       20.12
+      ]
      ],
      [
       "Pink machines on call, real work gets done",
-      "ピンクの重機を呼べば、仕事はガチで片づく"
+      "ピンクの重機を呼べば、仕事はガチで片づく",
+      [
+       22.9
+      ]
      ]
     ]
    },
@@ -144,11 +221,19 @@
     "l": [
      [
       "Pink machines, the work is real",
-      "重機はピンク、仕事はガチ"
+      "重機はピンク、仕事はガチ",
+      [
+       27.62,
+       32.54
+      ]
      ],
      [
       "Just as planned, just as planned",
-      "計画どおり、計画どおり"
+      "計画どおり、計画どおり",
+      [
+       30.04,
+       35.12
+      ]
      ]
     ]
    },
@@ -157,19 +242,31 @@
     "l": [
      [
       "Check the height, check the space, leave room to step back",
-      "高さを確かめ、作業スペースを確かめ、下がれる余地を残す"
+      "高さを確かめ、作業スペースを確かめ、下がれる余地を残す",
+      [
+       37.6
+      ]
      ],
      [
       "Scaffold up tight, hold the rubble back",
-      "足場をしっかり組んで、ガラを外へ出さない"
+      "足場をしっかり組んで、ガラを外へ出さない",
+      [
+       40.66
+      ]
      ],
      [
       "Water on the dust, curtains up, keep it clean",
-      "散水して、カーテンを張って、粉じんを出さない"
+      "散水して、カーテンを張って、粉じんを出さない",
+      [
+       42.96
+      ]
      ],
      [
       "Hollow out the middle, pull the walls in, that's the scheme",
-      "中をくり抜いて、壁は内側へ。それが計画"
+      "中をくり抜いて、壁は内側へ。それが計画",
+      [
+       45.32
+      ]
      ]
     ]
    },
@@ -178,7 +275,11 @@
     "l": [
      [
       "Pink machines, the work is real / Just as planned, just as planned (x2)",
-      "重機はピンク、仕事はガチ ／ 計画どおり、計画どおり"
+      "重機はピンク、仕事はガチ ／ 計画どおり、計画どおり",
+      [
+       48.2
+      ],
+      1
      ]
     ]
    },
@@ -187,31 +288,52 @@
     "l": [
      [
       "Hey! Up, up, down, down, crunch it, munch it, to the ground",
-      "ヘイ！ 上、上、下、下。バリバリ、ムシャムシャ、地面まで"
+      "ヘイ！ 上、上、下、下。バリバリ、ムシャムシャ、地面まで",
+      [
+       50.4
+      ]
      ],
      [
       "Rat-a-tat, what was that? Real work, tip my hat",
-      "ダダダッ、今のは何？ ガチの仕事さ、帽子を取ってごあいさつ"
+      "ダダダッ、今のは何？ ガチの仕事さ、帽子を取ってごあいさつ",
+      [
+       53.0
+      ]
      ],
      [
       "Step, step, hop, skip, wall by wall, we never slip",
-      "ステップ、ステップ、ホップ、スキップ。壁を一枚ずつ、しくじらない"
+      "ステップ、ステップ、ホップ、スキップ。壁を一枚ずつ、しくじらない",
+      [
+       55.6
+      ]
      ],
      [
       "Draw the plan, uh-huh, work the plan, just as planned, yes we can",
-      "計画を引いて、うんうん、計画どおりに動かす。計画どおり、できるとも"
+      "計画を引いて、うんうん、計画どおりに動かす。計画どおり、できるとも",
+      [
+       58.2
+      ]
      ],
      [
       "Splish-splash, water on the dust, clean, clean, in pink we trust",
-      "パシャパシャ、粉じんに散水。きれいに、きれいに。ピンクを信じる"
+      "パシャパシャ、粉じんに散水。きれいに、きれいに。ピンクを信じる",
+      [
+       60.8
+      ]
      ],
      [
       "No beast, no magic, la-la-la, just real work, ha-ha-ha",
-      "召喚獣なし、魔法なし、ラララ。あるのはガチの仕事、ハハハ"
+      "召喚獣なし、魔法なし、ラララ。あるのはガチの仕事、ハハハ",
+      [
+       63.4
+      ]
      ],
      [
       "Big, small, short, tall, ding-dong, we take them all",
-      "大きい、小さい、低い、高い。ピンポーン、全部やる"
+      "大きい、小さい、低い、高い。ピンポーン、全部やる",
+      [
+       66.0
+      ]
      ]
     ]
    },
@@ -220,7 +342,10 @@
     "l": [
      [
       "Pink machines! Real work!",
-      "重機はピンク！ 仕事はガチ！"
+      "重機はピンク！ 仕事はガチ！",
+      [
+       68.6
+      ]
      ]
     ]
    }
@@ -239,31 +364,52 @@
     "l": [
      [
       "If we're gonna break it, break it with style",
-      "どうせ壊すなら、かっこよく壊そう"
+      "どうせ壊すなら、かっこよく壊そう",
+      [
+       1.2
+      ]
      ],
      [
       "(Break it with style)",
-      "（かっこよく壊そう）"
+      "（かっこよく壊そう）",
+      [
+       3.9
+      ]
      ],
      [
       "Pink in the grey, you can see us for miles",
-      "灰色の街にピンク、遠くからでも見えるだろ"
+      "灰色の街にピンク、遠くからでも見えるだろ",
+      [
+       5.9
+      ]
      ],
      [
       "(See us for miles)",
-      "（遠くからでも見えるだろ）"
+      "（遠くからでも見えるだろ）",
+      [
+       8.7
+      ]
      ],
      [
       "Tear down the old, let the morning in",
-      "古いものを壊して、朝の光を入れよう"
+      "古いものを壊して、朝の光を入れよう",
+      [
+       10.7
+      ]
      ],
      [
       "(Let the morning in)",
-      "（朝の光を入れよう）"
+      "（朝の光を入れよう）",
+      [
+       13.4
+      ]
      ],
      [
       "An empty lot is where new days begin",
-      "更地は、新しい日々が始まる場所"
+      "更地は、新しい日々が始まる場所",
+      [
+       15.4
+      ]
      ]
     ]
    },
@@ -272,19 +418,31 @@
     "l": [
      [
       "If we're gonna break it, break it with style",
-      "どうせ壊すなら、かっこよく壊そう"
+      "どうせ壊すなら、かっこよく壊そう",
+      [
+       20.7
+      ]
      ],
      [
       "Pink in the grey, you can see us for miles",
-      "灰色の街にピンク、遠くからでも見えるだろ"
+      "灰色の街にピンク、遠くからでも見えるだろ",
+      [
+       25.4
+      ]
      ],
      [
       "Tear down the old, let the morning in",
-      "古いものを壊して、朝の光を入れよう"
+      "古いものを壊して、朝の光を入れよう",
+      [
+       30.2
+      ]
      ],
      [
       "An empty lot is where new days begin",
-      "更地は、新しい日々が始まる場所"
+      "更地は、新しい日々が始まる場所",
+      [
+       35.0
+      ]
      ]
     ]
    },
@@ -293,31 +451,52 @@
     "l": [
      [
       "If we're gonna break it, break it with style",
-      "どうせ壊すなら、かっこよく壊そう"
+      "どうせ壊すなら、かっこよく壊そう",
+      [
+       39.6
+      ]
      ],
      [
       "(Break it with style)",
-      "（かっこよく壊そう）"
+      "（かっこよく壊そう）",
+      [
+       42.3
+      ]
      ],
      [
       "Pink in the grey, you can see us for miles",
-      "灰色の街にピンク、遠くからでも見えるだろ"
+      "灰色の街にピンク、遠くからでも見えるだろ",
+      [
+       44.3
+      ]
      ],
      [
       "(See us for miles)",
-      "（遠くからでも見えるだろ）"
+      "（遠くからでも見えるだろ）",
+      [
+       47.1
+      ]
      ],
      [
       "Tear down the old, let the morning in",
-      "古いものを壊して、朝の光を入れよう"
+      "古いものを壊して、朝の光を入れよう",
+      [
+       49.1
+      ]
      ],
      [
       "(Let the morning in)",
-      "（朝の光を入れよう）"
+      "（朝の光を入れよう）",
+      [
+       51.8
+      ]
      ],
      [
       "An empty lot is where new days begin",
-      "更地は、新しい日々が始まる場所"
+      "更地は、新しい日々が始まる場所",
+      [
+       53.8
+      ]
      ]
     ]
    }
@@ -336,35 +515,59 @@
     "l": [
      [
       "I'm a building, don't ask me my age",
-      "私は、ビル。歳は、ないしょ。"
+      "私は、ビル。歳は、ないしょ。",
+      [
+       5.56
+      ]
      ],
      [
       "Your empty room, last morning, last page",
-      "きみのいない部屋に、最後の朝。"
+      "きみのいない部屋に、最後の朝。",
+      [
+       8.16
+      ]
      ],
      [
       "I loved how you'd run in and call, \"I'm home\"",
-      "きみの「ただいま」が、好きだった。"
+      "きみの「ただいま」が、好きだった。",
+      [
+       10.68
+      ]
      ],
      [
       "Now it's only the sunlight walking alone",
-      "今は、朝の光だけが歩いている。"
+      "今は、朝の光だけが歩いている。",
+      [
+       13.38
+      ]
      ],
      [
       "They measured me up and they read every line",
-      "図面を、すみからすみまで読まれて。"
+      "図面を、すみからすみまで読まれて。",
+      [
+       16.06
+      ]
      ],
      [
       "My age and my weight, no secret is mine",
-      "歳も、体重も、バレてしまった。"
+      "歳も、体重も、バレてしまった。",
+      [
+       18.9
+      ]
      ],
      [
       "So just for today, let me look my best",
-      "せめて今日は、かっこよく。"
+      "せめて今日は、かっこよく。",
+      [
+       21.58
+      ]
      ],
      [
       "Back straight, chin up, ready for the rest",
-      "背すじをのばして、待っていた。"
+      "背すじをのばして、待っていた。",
+      [
+       24.3
+      ]
      ]
     ]
    },
@@ -373,7 +576,10 @@
     "l": [
      [
       "Here comes a shadow, I'm holding my breath",
-      "大きな影が来る。息をとめる。"
+      "大きな影が来る。息をとめる。",
+      [
+       27.08
+      ]
      ]
     ]
    },
@@ -382,35 +588,59 @@
     "l": [
      [
       "Pink! Polka dots! Are you for real?",
-      "ピンク！ 水玉！ うそでしょ？"
+      "ピンク！ 水玉！ うそでしょ？",
+      [
+       29.8
+      ]
      ],
      [
       "Pink polka dots on a body of steel",
-      "鉄の体に、ピンクの水玉。"
+      "鉄の体に、ピンクの水玉。",
+      [
+       32.8
+      ]
      ],
      [
       "Hold up! Wait up, what? Nobody told me!",
-      "ちょっと待って。なに？ 聞いてないっす。"
+      "ちょっと待って。なに？ 聞いてないっす。",
+      [
+       35.06
+      ]
      ],
      [
       "Had my tears all ready, now the laughing controls me",
-      "泣く準備はできてたのに、笑ってしまった。"
+      "泣く準備はできてたのに、笑ってしまった。",
+      [
+       38.08
+      ]
      ],
      [
       "Hey! That's a pipe! That tickles, stop!",
-      "あ、そこ配管。くすぐったい！"
+      "あ、そこ配管。くすぐったい！",
+      [
+       40.84
+      ]
      ],
      [
       "Shaking and giggling from the bottom to the top",
-      "下から上まで、笑ってゆれる。"
+      "下から上まで、笑ってゆれる。",
+      [
+       43.44
+      ]
      ],
      [
       "Hey! Not that spot! Oh, what a day!",
-      "そこはだめ！ なんて日だ。"
+      "そこはだめ！ なんて日だ。",
+      [
+       46.18
+      ]
      ],
      [
       "Never thought I'd be laughing on my very last day",
-      "最後の日に、笑うなんて。"
+      "最後の日に、笑うなんて。",
+      [
+       48.8
+      ]
      ]
     ]
    },
@@ -419,11 +649,17 @@
     "l": [
      [
       "Every year you stood up tall",
-      "きみが毎年、背をはかった。"
+      "きみが毎年、背をはかった。",
+      [
+       51.66
+      ]
      ],
      [
       "Pencil lines still along the wall",
-      "えんぴつの線。"
+      "えんぴつの線。",
+      [
+       57.26
+      ]
      ]
     ]
    },
@@ -432,11 +668,17 @@
     "l": [
      [
       "I'm home",
-      "「ただいま。」"
+      "「ただいま。」",
+      [
+       63.2
+      ]
      ],
      [
       "Welcome home",
-      "「おかえり。」"
+      "「おかえり。」",
+      [
+       67.48
+      ]
      ]
     ]
    },
@@ -445,19 +687,31 @@
     "l": [
      [
       "All the sky I hid so long",
-      "ずっと屋根で、かくしてきた空を"
+      "ずっと屋根で、かくしてきた空を",
+      [
+       69.7
+      ]
      ],
      [
       "I give it back to you",
-      "この青空を、きみに返すよ。"
+      "この青空を、きみに返すよ。",
+      [
+       74.3
+      ]
      ],
      [
       "All the blue above my roof",
-      "屋根の上の、青空ぜんぶ"
+      "屋根の上の、青空ぜんぶ",
+      [
+       76.8
+      ]
      ],
      [
       "I give it back to you",
-      "きみに返すよ。"
+      "きみに返すよ。",
+      [
+       79.6
+      ]
      ]
     ]
    },
@@ -466,31 +720,52 @@
     "l": [
      [
       "Top floor first, then one by one",
-      "上の階から、順番に。"
+      "上の階から、順番に。",
+      [
+       84.3
+      ]
      ],
      [
       "Open up the roof and let in the sun",
-      "屋根をあけて、お日さまを入れて。"
+      "屋根をあけて、お日さまを入れて。",
+      [
+       86.98
+      ]
      ],
      [
       "Piece by piece and row by row",
-      "ひとつずつ、一列ずつ。"
+      "ひとつずつ、一列ずつ。",
+      [
+       89.64
+      ]
      ],
      [
       "Gentle hands where the big arms go",
-      "大きな腕の、やさしい手つき。"
+      "大きな腕の、やさしい手つき。",
+      [
+       92.4
+      ]
      ],
      [
       "No more ceiling, no more wall",
-      "もう天井も、壁もない。"
+      "もう天井も、壁もない。",
+      [
+       95.08
+      ]
      ],
      [
       "Just a great big sky, enough for all",
-      "みんなの分の、大きな空。"
+      "みんなの分の、大きな空。",
+      [
+       97.82
+      ]
      ],
      [
       "Say goodnight now, close the door",
-      "おやすみを言って、戸をしめて。"
+      "おやすみを言って、戸をしめて。",
+      [
+       100.6
+      ]
      ]
     ]
    },
@@ -499,7 +774,10 @@
     "l": [
      [
       "I'm not a building anymore",
-      "ビル、おわり。"
+      "ビル、おわり。",
+      [
+       103.26
+      ]
      ]
     ]
    },
@@ -508,19 +786,31 @@
     "l": [
      [
       "All the sky I hid so long",
-      "ずっと屋根で、かくしてきた"
+      "ずっと屋根で、かくしてきた",
+      [
+       105.9
+      ]
      ],
      [
       "I give it back to you",
-      "この青空を、きみに返すよ。"
+      "この青空を、きみに返すよ。",
+      [
+       109.8
+      ]
      ],
      [
       "All the blue above my roof",
-      "屋根の上の、青空ぜんぶ"
+      "屋根の上の、青空ぜんぶ",
+      [
+       112.2
+      ]
      ],
      [
       "I give it back to you",
-      "きみに返すよ。"
+      "きみに返すよ。",
+      [
+       115.7
+      ]
      ]
     ]
    },
@@ -529,19 +819,31 @@
     "l": [
      [
       "Now I'm a road and my age is zero",
-      "道に、なります。歳は、ゼロさい。"
+      "道に、なります。歳は、ゼロさい。",
+      [
+       119.5
+      ]
      ],
      [
       "Little feet running, \"I'm home\", hello",
-      "小さな足が走ってくる。「ただいま！」"
+      "小さな足が走ってくる。「ただいま！」",
+      [
+       124.1
+      ]
      ],
      [
       "New windows glowing one by one",
-      "新しい窓に、ひとつずつ灯がともる。"
+      "新しい窓に、ひとつずつ灯がともる。",
+      [
+       130.64
+      ]
      ],
      [
       "Good morning to you",
-      "いい朝を。"
+      "いい朝を。",
+      [
+       134.18
+      ]
      ]
     ]
    }

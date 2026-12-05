@@ -45,6 +45,8 @@ def main():
         js.append({'id': k, 'name': n, 'desc': d, 'sec': round(sec), 'color': col, 'size': os.path.getsize(dst), 'lyrics': lyrics(ly)})
         print(n, round(sec, 1), '秒', [(s['h'], len(s['l'])) for s in js[-1]['lyrics']])
     open(HERE + '/songs.json', 'w', encoding='utf-8').write(json.dumps(js, ensure_ascii=False, indent=1))
+    # 歌詞の各行に「歌い始めの秒」を付ける（ページが、歌っている所に合わせて歌詞を出すのに使う）。新しい曲は聞き取りに数分かかる
+    subprocess.run(['python', HERE + '/tools/timing.py'], check=True)
 
 
 main()
