@@ -322,5 +322,229 @@
     ]
    }
   ]
+ },
+ {
+  "id": "d",
+  "name": "I Give It Back to You",
+  "desc": "この青空を、きみに返すよ",
+  "sec": 141,
+  "color": "#3a8fd6",
+  "size": 4681578,
+  "lyrics": [
+   {
+    "h": "静かなラップ",
+    "l": [
+     [
+      "I'm a building, don't ask me my age",
+      "私は、ビル。歳は、ないしょ。"
+     ],
+     [
+      "Your empty room, last morning, last page",
+      "きみのいない部屋に、最後の朝。"
+     ],
+     [
+      "I loved how you'd run in and call, \"I'm home\"",
+      "きみの「ただいま」が、好きだった。"
+     ],
+     [
+      "Now it's only the sunlight walking alone",
+      "今は、朝の光だけが歩いている。"
+     ],
+     [
+      "They measured me up and they read every line",
+      "図面を、すみからすみまで読まれて。"
+     ],
+     [
+      "My age and my weight, no secret is mine",
+      "歳も、体重も、バレてしまった。"
+     ],
+     [
+      "So just for today, let me look my best",
+      "せめて今日は、かっこよく。"
+     ],
+     [
+      "Back straight, chin up, ready for the rest",
+      "背すじをのばして、待っていた。"
+     ]
+    ]
+   },
+   {
+    "h": "ささやき",
+    "l": [
+     [
+      "Here comes a shadow, I'm holding my breath",
+      "大きな影が来る。息をとめる。"
+     ]
+    ]
+   },
+   {
+    "h": "ラップ・ピンクの水玉",
+    "l": [
+     [
+      "Pink! Polka dots! Are you for real?",
+      "ピンク！ 水玉！ うそでしょ？"
+     ],
+     [
+      "Pink polka dots on a body of steel",
+      "鉄の体に、ピンクの水玉。"
+     ],
+     [
+      "Hold up! Wait up, what? Nobody told me!",
+      "ちょっと待って。なに？ 聞いてないっす。"
+     ],
+     [
+      "Had my tears all ready, now the laughing controls me",
+      "泣く準備はできてたのに、笑ってしまった。"
+     ],
+     [
+      "Hey! That's a pipe! That tickles, stop!",
+      "あ、そこ配管。くすぐったい！"
+     ],
+     [
+      "Shaking and giggling from the bottom to the top",
+      "下から上まで、笑ってゆれる。"
+     ],
+     [
+      "Hey! Not that spot! Oh, what a day!",
+      "そこはだめ！ なんて日だ。"
+     ],
+     [
+      "Never thought I'd be laughing on my very last day",
+      "最後の日に、笑うなんて。"
+     ]
+    ]
+   },
+   {
+    "h": "柱のえんぴつの線",
+    "l": [
+     [
+      "Every year you stood up tall",
+      "きみが毎年、背をはかった。"
+     ],
+     [
+      "Pencil lines still along the wall",
+      "えんぴつの線。"
+     ]
+    ]
+   },
+   {
+    "h": "声だけ",
+    "l": [
+     [
+      "I'm home",
+      "「ただいま。」"
+     ],
+     [
+      "Welcome home",
+      "「おかえり。」"
+     ]
+    ]
+   },
+   {
+    "h": "サビ",
+    "l": [
+     [
+      "All the sky I hid so long",
+      "ずっと屋根で、かくしてきた空を"
+     ],
+     [
+      "I give it back to you",
+      "この青空を、きみに返すよ。"
+     ],
+     [
+      "All the blue above my roof",
+      "屋根の上の、青空ぜんぶ"
+     ],
+     [
+      "I give it back to you",
+      "きみに返すよ。"
+     ]
+    ]
+   },
+   {
+    "h": "ラップ・上から順番に",
+    "l": [
+     [
+      "Top floor first, then one by one",
+      "上の階から、順番に。"
+     ],
+     [
+      "Open up the roof and let in the sun",
+      "屋根をあけて、お日さまを入れて。"
+     ],
+     [
+      "Piece by piece and row by row",
+      "ひとつずつ、一列ずつ。"
+     ],
+     [
+      "Gentle hands where the big arms go",
+      "大きな腕の、やさしい手つき。"
+     ],
+     [
+      "No more ceiling, no more wall",
+      "もう天井も、壁もない。"
+     ],
+     [
+      "Just a great big sky, enough for all",
+      "みんなの分の、大きな空。"
+     ],
+     [
+      "Say goodnight now, close the door",
+      "おやすみを言って、戸をしめて。"
+     ]
+    ]
+   },
+   {
+    "h": "声だけ",
+    "l": [
+     [
+      "I'm not a building anymore",
+      "ビル、おわり。"
+     ]
+    ]
+   },
+   {
+    "h": "サビ",
+    "l": [
+     [
+      "All the sky I hid so long",
+      "ずっと屋根で、かくしてきた"
+     ],
+     [
+      "I give it back to you",
+      "この青空を、きみに返すよ。"
+     ],
+     [
+      "All the blue above my roof",
+      "屋根の上の、青空ぜんぶ"
+     ],
+     [
+      "I give it back to you",
+      "きみに返すよ。"
+     ]
+    ]
+   },
+   {
+    "h": "終わり",
+    "l": [
+     [
+      "Now I'm a road and my age is zero",
+      "道に、なります。歳は、ゼロさい。"
+     ],
+     [
+      "Little feet running, \"I'm home\", hello",
+      "小さな足が走ってくる。「ただいま！」"
+     ],
+     [
+      "New windows glowing one by one",
+      "新しい窓に、ひとつずつ灯がともる。"
+     ],
+     [
+      "Good morning to you",
+      "いい朝を。"
+     ]
+    ]
+   }
+  ]
  }
 ]
